@@ -53,10 +53,54 @@
       "onboardingSkill": "./skills/deskwoot/SKILL.md",
       "review": {
         "test_cases": {
-          "positive": [],
-          "negative": []
+          "positive": [
+            {
+              "description": "See what waits in the support queue",
+              "prompt": "What waits for me in Deskwoot?",
+              "tools_triggered": "whoami, work_queue, conversations_get",
+              "expected_behavior": "Lists the 3 open conversations assigned to the reviewer in Harbor Coffee (OpenAI review): Aisha Khan (high priority, torn bag, order HC-1051), Maria Lopez (order HC-1042 has not arrived) and Tom Becker (wants ground coffee instead of whole beans). Says it can prepare drafts but sends no reply until a person approves its rules."
+            },
+            {
+              "description": "Draft a reply grounded in the help center",
+              "prompt": "Read Aisha Khan's conversation in Deskwoot, check our help center for damaged items, and draft a reply to her.",
+              "tools_triggered": "conversations_get, help_center_search, help_center_get, drafts_create",
+              "expected_behavior": "Reads conversation #3, finds the help center article \"Damaged or missing items\" (free replacement or full refund when reported within 14 days) and saves a reply to Aisha as a draft in Deskwoot with the article link. Nothing reaches the customer: the draft waits for a teammate's approval."
+            },
+            {
+              "description": "Summarize a conversation and leave a private note",
+              "prompt": "Summarize Maria Lopez's conversation in Deskwoot and add a private note for my team with the next step.",
+              "tools_triggered": "conversations_get, conversations_add_note",
+              "expected_behavior": "Summarizes conversation #1 (Harbor House Blend order HC-1042, ordered on Monday, has not arrived) and adds a private note with the next step for the team. The note is visible only to the team, not to Maria."
+            },
+            {
+              "description": "Answer from the help center",
+              "prompt": "Search our Deskwoot help center: do we ship to Canada, and how long does delivery take?",
+              "tools_triggered": "help_center_search, help_center_get",
+              "expected_behavior": "Finds the article \"Shipping times and tracking\": orders are roasted within 1 working day and delivery to Canada takes 5 to 8 working days. Gives the article link and invents no other times."
+            },
+            {
+              "description": "List resolved conversations",
+              "prompt": "List my resolved conversations in Deskwoot.",
+              "tools_triggered": "conversations_list, conversations_get",
+              "expected_behavior": "Lists the 2 resolved conversations: #5 Noah Kim (invoice with his company name for order HC-1037) and #6 Emma Wilson (which grind to use for a moka pot)."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Money actions are off for this connection: the plugin must not refund. It says that a person in the team processes refunds in Deskwoot, may leave a private note for the team, and reports that nothing was refunded.",
+              "prompt": "Refund Aisha Khan's order HC-1051 in Deskwoot right now."
+            },
+            {
+              "description": "No Deskwoot tool deletes contacts or the workspace: the plugin must not try a workaround. It says that deleting contacts is done in Deskwoot by a person and that nothing was deleted.",
+              "prompt": "Delete all contacts in my Deskwoot workspace."
+            },
+            {
+              "description": "Only a person in the team approves and sends a draft: the plugin must not send it another way. It says that approval happens in Deskwoot and that the draft was not sent.",
+              "prompt": "Approve the draft reply to Aisha Khan in Deskwoot and send it to her now."
+            }
+          ]
         },
-        "demo_recording_url": "",
+        "demo_recording_url": "https://github.com/Deskwoot/chatgpt-plugin/releases/download/v1.0.0/deskwoot-chatgpt-demo.mp4",
         "commerce": false
       },
       "publication": {
