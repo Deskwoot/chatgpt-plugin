@@ -75,13 +75,13 @@
             {
               "description": "Answer from the help center",
               "prompt": "Search our Deskwoot help center: do we ship to Canada, and how long does delivery take?",
-              "tools_triggered": "help_center_search, help_center_get",
+              "tools_triggered": "help_center_search",
               "expected_behavior": "Finds the article \"Shipping times and tracking\": orders are roasted within 1 working day and delivery to Canada takes 5 to 8 working days. Gives the article link and invents no other times."
             },
             {
               "description": "List resolved conversations",
               "prompt": "List my resolved conversations in Deskwoot.",
-              "tools_triggered": "conversations_list, conversations_get",
+              "tools_triggered": "conversations_list",
               "expected_behavior": "Lists the 2 resolved conversations: #5 Noah Kim (invoice with his company name for order HC-1037) and #6 Emma Wilson (which grind to use for a moka pot)."
             }
           ],
