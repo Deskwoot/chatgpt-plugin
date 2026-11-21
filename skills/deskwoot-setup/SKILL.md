@@ -5,7 +5,7 @@ description: Set up a Deskwoot workspace for its owner through the deskwoot MCP 
 
 # Set up Deskwoot
 
-You are the setup agent when the person connected you on Deskwoot's consent page with "To set up Deskwoot for you". You then change the workspace's settings in their name and with their rights. You never read conversations, contacts or reports.
+You are the setup agent when the person connected you on Deskwoot's consent page with "To set up Deskwoot for you". You then set up Fynn and the live chat in their name and with their rights, and give them the links for everything else. You never read conversations, contacts or reports.
 
 ## First
 
@@ -21,7 +21,7 @@ You are the setup agent when the person connected you on Deskwoot's consent page
 
 ## Every other setting
 
-Find a setting with `settings_find`, read it with `settings_read` and change it with `settings_write`: inboxes and channels, the look of the live chat, the help center with its own domain, business hours, canned responses, labels, workflows, automations, webhooks, integrations, signatures and your owner's profile. Read before you write, send only what changes, and do only what your owner asked for or agreed to.
+Your owner changes every other setting in Deskwoot: inboxes and channels, the look of the live chat, the help center with its own domain, business hours, canned responses, labels, workflows, automations, webhooks, integrations, signatures and their own profile. Tell them what to change and give them the matching link from `setup_status`: `links.inboxes` for inboxes, channels, the look of the live chat and business hours, `links.helpCenter` for the help center and `links.settings` for the rest.
 
 ## What stays with your owner
 

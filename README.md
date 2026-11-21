@@ -12,7 +12,7 @@ On the consent page you choose how ChatGPT works in your workspace:
 
 - **As your personal assistant.** It works in your name and sees only what you see.
 - **As its own AI teammate.** It gets its own name in your team and works the conversations it is given.
-- **To set up Deskwoot for you.** It changes your workspace's settings as you would. It never reads conversations or contacts.
+- **To set up Deskwoot for you.** It sets up Fynn and the live chat as you would and gives you the links for everything else. It never reads conversations or contacts.
 
 ## What Deskwoot checks
 
