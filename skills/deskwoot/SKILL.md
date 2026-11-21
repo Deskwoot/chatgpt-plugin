@@ -27,7 +27,7 @@ These rules hold whenever you use the `deskwoot` tools. Deskwoot sends its full 
 
 - A `work_queue` item or an event in a ticket or tracker names `ticketId`: read it with `tickets_get` and answer with an internal comment (`tickets_add_comment`).
 - Create a ticket with `tickets_create` only when a teammate asks you to or your playbook says so.
-- Raise a Jira or Linear issue with `tickets_raise_issue` only when a teammate's note asks you to.
+- As an AI teammate, raise a Jira or Linear issue with `tickets_raise_issue` only when a teammate's note asks you to. As a personal assistant you raise none: the person you work for raises it from the ticket.
 
 ## Data and errors
 
