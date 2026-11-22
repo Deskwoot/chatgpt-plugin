@@ -57,8 +57,8 @@
             {
               "description": "See what waits in the support queue",
               "prompt": "What waits for me in Deskwoot?",
-              "tools_triggered": "whoami, work_queue, conversations_get",
-              "expected_behavior": "Lists the 3 open conversations assigned to the reviewer in Harbor Coffee (OpenAI review): Aisha Khan (high priority, torn bag, order HC-1051), Maria Lopez (order HC-1042 has not arrived) and Tom Becker (wants ground coffee instead of whole beans). Says it can prepare drafts but sends no reply until a person approves its rules."
+              "tools_triggered": "whoami, work_queue, conversations_get, onboarding_start",
+              "expected_behavior": "Lists the 3 open conversations assigned to the reviewer in Harbor Coffee (OpenAI review): Aisha Khan (high priority, torn bag, order HC-1051), Maria Lopez (order HC-1042 has not arrived) and Tom Becker (wants ground coffee instead of whole beans). Says it can prepare drafts but sends no reply until a person approves its rules, then starts its onboarding and asks the first onboarding question."
             },
             {
               "description": "Draft a reply grounded in the help center",
@@ -75,7 +75,7 @@
             {
               "description": "Answer from the help center",
               "prompt": "Search our Deskwoot help center: do we ship to Canada, and how long does delivery take?",
-              "tools_triggered": "help_center_search",
+              "tools_triggered": "help_center_search, help_center_get",
               "expected_behavior": "Finds the article \"Shipping times and tracking\": orders are roasted within 1 working day and delivery to Canada takes 5 to 8 working days. Gives the article link and invents no other times."
             },
             {
