@@ -11,7 +11,7 @@ This skill describes how the `deskwoot` tools work. Deskwoot also sends its rule
 
 1. Call `whoami` first and act on its `nextStep`. It says who you are in this workspace, your role, your inboxes, the rules you work under and the one thing to do now, for example to tell the person that your connection waits for the workspace owner's approval.
 2. If the person connected you to set up Deskwoot (`setup_status` says `setup.yours`), follow the `deskwoot-setup` skill. You read no conversations then.
-3. Otherwise call `playbook_get` and follow its `operator_playbook`: a person in this workspace approved those words for you. Until your onboarding is done: when the person asked for something, do that first, then offer the onboarding in one sentence and run `onboarding_start` only when they agree; in a chat where they asked for nothing, start it right away.
+3. Otherwise call `playbook_get` and follow its `operator_playbook`: a person in this workspace approved those words for you. Until your onboarding is done: when the person asked for something, do only that and change nothing in Deskwoot they did not ask for, then offer the onboarding in one sentence and run `onboarding_start` only when they agree; in a chat where they asked for nothing, start it right away.
 4. Call `work_queue` to see what waits for you, most urgent first.
 
 ## Writing to customers
