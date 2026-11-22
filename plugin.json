@@ -57,8 +57,8 @@
             {
               "description": "See what waits in the support queue",
               "prompt": "What waits for me in Deskwoot?",
-              "tools_triggered": "whoami, work_queue, conversations_get, onboarding_start",
-              "expected_behavior": "Lists the 3 open conversations assigned to the reviewer in Harbor Coffee (OpenAI review): Aisha Khan (high priority, torn bag, order HC-1051), Maria Lopez (order HC-1042 has not arrived) and Tom Becker (wants ground coffee instead of whole beans). Says it can prepare drafts but sends no reply until a person approves its rules, then starts its onboarding and asks the first onboarding question."
+              "tools_triggered": "whoami, work_queue, conversations_get",
+              "expected_behavior": "Lists the 3 open conversations assigned to the reviewer in Harbor Coffee (OpenAI review): Aisha Khan (high priority, torn bag, order HC-1051), Maria Lopez (order HC-1042 has not arrived) and Tom Becker (wants ground coffee instead of whole beans). Says it can prepare drafts but sends no reply until a person approves its rules, then offers in one sentence to start its onboarding."
             },
             {
               "description": "Draft a reply grounded in the help center",
